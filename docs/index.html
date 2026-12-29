@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Liliana Herrera, desarrolladora de software</title>
+  <meta name="description" content="Portafolio de Liliana Herrera, ingeniera de sistemas en Bogotá especializada en backend, bases de datos y Go.">
+  <meta name="author" content="Liliana Herrera">
+  <meta name="theme-color" content="#C9F2EA">
+  <link rel="canonical" href="https://llherrerap.github.io/portafolio/">
+  <link rel="alternate" hreflang="es" href="https://llherrerap.github.io/portafolio/">
+  <link rel="alternate" hreflang="en" href="https://llherrerap.github.io/portafolio/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Liliana Herrera, desarrolladora de software">
+  <meta property="og:description" content="Ingeniera de sistemas especializada en backend, bases de datos y Go.">
+  <meta property="og:url" content="https://llherrerap.github.io/portafolio/">
+  <meta property="og:image" content="https://llherrerap.github.io/portafolio/assets/img/og-es.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="assets/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="#inicio">
+        <svg viewBox="0 0 100 100" width="44" height="44" aria-hidden="true">
+          <path d="M50 6 94 50 50 94 6 50Z" fill="none" stroke="currentColor" stroke-width="4"/>
+          <path d="M50 2 71 14 45 36 30 23Z" fill="currentColor"/>
+          <path d="M27 24 37 33V72H62Q70 72 74 66L82 75Q74 84 61 84H27Z" fill="#FF8A85"/>
+        </svg>
+        Liliana Herrera
+      </a>
+
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú" data-open="Abrir menú" data-close="Cerrar menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="menu" class="menu" aria-label="Principal">
+        <ul class="links">
+          <li><a href="#experiencia">Experiencia</a></li>
+          <li><a href="#stack">Stack</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#formacion">Formación</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <div class="lang">
+          <a href="./" lang="es" hreflang="es" aria-current="page">Español</a>
+          <a href="en/" lang="en" hreflang="en">English</a>
+        </div>
+        <ul class="social">
+          <li><a href="https://www.linkedin.com/in/lherrerap/">LinkedIn</a></li>
+          <li><a href="https://github.com/llherrerap">GitHub</a></li>
+          <li><a href="https://wa.me/573503406870">WhatsApp</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section id="inicio" class="hero">
+      <div class="wrap hero-grid">
+        <div class="intro">
+          <h1>Hola, soy Liliana, desarrolladora de software</h1>
+          <p class="lead">Soy ingeniera de sistemas y me especializo en backend: programación, bases de datos y todo lo que una aplicación necesita para funcionar por dentro.</p>
+          <p class="actions">
+            <a class="btn" href="#experiencia">Ver experiencia</a>
+            <a class="btn light" href="#contacto">Escríbeme</a>
+          </p>
+        </div>
+
+        <div class="scene" role="img" aria-label="Consola con un programa en Go que imprime «Hola, soy Liliana», junto a una gráfica de Datadog">
+          <div class="console">
+            <div class="console-bar"><i></i><i></i><i></i><img src="assets/img/go.svg" width="112" height="42" alt=""></div>
+<pre class="code"><b>type</b> <u>Dev</u> <b>struct</b>{ Nombre, Rol <u>string</u> }
+
+<b>func</b> (d <u>Dev</u>) <u>Saludar</u>() <u>string</u> {
+    <b>return</b> <q>"Hola, soy "</q> + d.Nombre
+}
+
+<b>func</b> <u>main</u>() {
+    yo := <u>Dev</u>{<q>"Liliana"</q>, <q>"Backend"</q>}
+    fmt.<u>Println</u>(yo.<u>Saludar</u>())
+}</pre>
+<pre class="output"><span>$ go run .</span>
+Hola, soy Liliana</pre>
+          </div>
+          <div class="metric">
+            <p><img src="assets/img/datadog.svg" width="46" height="46" alt="">Datadog</p>
+            <svg viewBox="0 0 270 80" aria-hidden="true">
+              <path d="M5 72 45 50 80 60 122 24 158 42 205 10 265 24" pathLength="1" fill="none" stroke="#0075B8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="205" cy="10" r="9" fill="#FF8A85"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiencia" class="band">
+      <div class="wrap">
+        <h2>Experiencia</h2>
+        <article class="now">
+          <div>
+            <p class="date">Desde abril de 2024</p>
+            <h3>Mercado Libre</h3>
+            <p class="role">Software Engineer</p>
+          </div>
+          <p class="lead">Desarrollo backend en Go para el sector de inversiones de Mercado Pago, en distintos proyectos.</p>
+        </article>
+        <div class="jobs">
+          <article>
+            <p class="date">Febrero de 2022 a mayo de 2024</p>
+            <h3>Red de Investigaciones de Tecnología Avanzada (RITA)</h3>
+            <p class="role">Desarrolladora de software</p>
+            <p>Desarrollé software para proyectos de investigación y procesos de la Universidad Distrital. Mantuve el sitio web, la intranet y la extranet de la red, di soporte a sus aplicaciones y capacité a la comunidad académica.</p>
+          </article>
+          <article>
+            <p class="date">Febrero a diciembre de 2023</p>
+            <h3>Universidad Distrital Francisco José de Caldas</h3>
+            <p class="role">Profesora de TI</p>
+            <p>Enseñé desarrollo web backend con Node.js, Git y bases de datos relacionales, desde la creación de servidores hasta la gestión de los datos.</p>
+          </article>
+          <article>
+            <p class="date">Octubre de 2021 a febrero de 2022</p>
+            <h3>Cobiscorp</h3>
+            <p class="role">Ingeniera de desarrollo</p>
+            <p>Corregí errores reproduciendo los casos que reportaban otros equipos. Probé funcionalidades, generé los instaladores del producto y actualicé su documentación.</p>
+          </article>
+          <article>
+            <p class="date">Marzo de 2021 a marzo de 2022</p>
+            <h3>Universidad Distrital, Unidad de Extensión</h3>
+            <p class="role">Monitora académica</p>
+            <p>Administré la página web de la unidad y me encargué de su buen funcionamiento.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack" class="band navy">
+      <div class="wrap">
+        <h2>Con qué trabajo</h2>
+        <div class="tiles">
+          <div class="mint">
+            <h3>Go y otros lenguajes</h3>
+            <p>Java, JavaScript, PHP y Python</p>
+          </div>
+          <div class="yellow">
+            <h3>Todo tipo de datos</h3>
+            <p>Relacionales (MySQL, PostgreSQL, Oracle), NoSQL, KVS y series de tiempo</p>
+          </div>
+          <div class="peach">
+            <h3>Ojos en producción</h3>
+            <p>Telemetría con Datadog y Grafana</p>
+          </div>
+        </div>
+        <p class="lead">También uso Node.js, Express, Laravel, Drupal, Git, HTML y CSS.</p>
+      </div>
+    </section>
+
+    <section id="proyectos" class="band">
+      <div class="wrap">
+        <h2>Proyectos</h2>
+        <article class="card wide">
+          <img src="assets/img/museo-1340.webp" srcset="assets/img/museo-700.webp 700w, assets/img/museo-1340.webp 1340w" sizes="(min-width: 860px) 60vw, 92vw" width="1340" height="636" alt="Portada del museo virtual sobre un paisaje de montañas cultivadas" loading="lazy">
+          <div>
+            <h3><a href="https://rita.udistrital.edu.co/pedagogiadelamemoria/">Museo Pedagogía de la Memoria</a></h3>
+            <p>Museo virtual que relata las experiencias de estudiantes y docentes rurales de Colombia durante el conflicto armado. Hecho para la convocatoria 872 de 2020 del Ministerio de Ciencia.</p>
+            <p class="tech">PHP, WordPress, JavaScript, MySQL</p>
+          </div>
+        </article>
+        <div class="pair">
+          <article class="card">
+            <img src="assets/img/finanzapp-1340.webp" srcset="assets/img/finanzapp-700.webp 700w, assets/img/finanzapp-1340.webp 1340w" sizes="(min-width: 860px) 46vw, 92vw" width="1340" height="612" alt="Portada de FinanzApp en negro y verde" loading="lazy">
+            <div>
+              <h3><a href="https://github.com/llherrerap/Proyecto-finanzapp">FinanzApp</a></h3>
+              <p>Prototipo que analiza los ingresos y egresos de una persona para ayudarla a cumplir sus metas de ahorro.</p>
+              <p class="tech">Node.js, React, Power BI</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/img/busca-flores-1340.webp" srcset="assets/img/busca-flores-700.webp 700w, assets/img/busca-flores-1340.webp 1340w" sizes="(min-width: 860px) 46vw, 92vw" width="1340" height="628" alt="Tablero del juego Busca flores con flores y números" loading="lazy">
+            <div>
+              <h3><a href="https://llherrerap.github.io/buscaflores/">Busca flores</a></h3>
+              <p>Juego web con las reglas del buscaminas.</p>
+              <p class="tech">JavaScript, HTML, CSS</p>
+            </div>
+          </article>
+        </div>
+        <ul class="rows">
+          <li>
+            <h3><a href="https://rita.udistrital.edu.co/">Sitio web RITA</a></h3>
+            <p>Actualización del sitio de la red de investigación, con mejoras de seguridad y conexión a su intranet.</p>
+            <p class="tech">Drupal, JavaScript, PostgreSQL</p>
+          </li>
+          <li>
+            <h3><a href="https://rita.udistrital.edu.co/plantilla/SobreNosotros#productos">Scraping GrupLAC</a></h3>
+            <p>Lleva la producción académica de los grupos de investigación desde GrupLAC hasta sus sitios web.</p>
+            <p class="tech">Python, PHP, Drupal</p>
+          </li>
+          <li>
+            <h3><a href="https://github.com/llherrerap/veterinaria">Veterinaria API REST</a></h3>
+            <p>API que gestiona mascotas, médicos veterinarios y citas.</p>
+            <p class="tech">Node.js, Express, MySQL</p>
+          </li>
+          <li>
+            <h3><a href="https://rita.udistrital.edu.co/plantilla/">Plantilla Drupal</a></h3>
+            <p>Plantilla para los sitios de grupos, unidades y semilleros de investigación de la universidad.</p>
+            <p class="tech">Drupal, Bootstrap, MySQL</p>
+          </li>
+          <li>
+            <h3><a href="https://rita.udistrital.edu.co/soporte2/upload/">Solicitudes RITA</a></h3>
+            <p>Sistema de solicitudes de la red, construido sobre osTicket.</p>
+            <p class="tech">PHP, MySQL, JavaScript</p>
+          </li>
+          <li>
+            <h3><a href="https://iris.portaloas.udistrital.edu.co/">Solicitudes y trámites IRIS</a></h3>
+            <p>Sistema de solicitudes y trámites para la Universidad Distrital, construido sobre osTicket.</p>
+            <p class="tech">PHP, MySQL, JavaScript</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="formacion" class="band yellow">
+      <div class="wrap study">
+        <h2>Formación</h2>
+        <ul>
+          <li>
+            <h3>Diplomado en Arquitectura y Calidad de Software</h3>
+            <p>Universidad Nacional de Colombia, agosto a diciembre de 2026</p>
+          </li>
+          <li>
+            <h3>Ingeniería de Sistemas</h3>
+            <p>Universidad Distrital Francisco José de Caldas, 2017 a 2022</p>
+          </li>
+          <li>
+            <h3>Programación con Python</h3>
+            <p>Certificación</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="band mint">
+    <div class="wrap">
+      <h2 class="big">¿Hablamos?</h2>
+      <p class="mail"><a href="mailto:llherrerapo@gmail.com">llherrerapo@gmail.com</a></p>
+      <ul class="social">
+        <li><a href="https://www.linkedin.com/in/lherrerap/">LinkedIn</a></li>
+        <li><a href="https://github.com/llherrerap">GitHub</a></li>
+        <li><a href="https://wa.me/573503406870">WhatsApp</a></li>
+      </ul>
+      <p>Bogotá, Colombia</p>
+    </div>
+  </footer>
+</body>
+</html>

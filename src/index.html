@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="[[es|en]]">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>[[Liliana Herrera, desarrolladora de software|Liliana Herrera, software developer]]</title>
+  <meta name="description" content="[[Portafolio de Liliana Herrera, ingeniera de sistemas en Bogotá especializada en backend, bases de datos y Go.|Portfolio of Liliana Herrera, a systems engineer in Bogotá who specializes in backend, databases and Go.]]">
+  <meta name="author" content="Liliana Herrera">
+  <meta name="theme-color" content="#C9F2EA">
+  <link rel="canonical" href="https://llherrerap.github.io/portafolio/[[|en/]]">
+  <link rel="alternate" hreflang="es" href="https://llherrerap.github.io/portafolio/">
+  <link rel="alternate" hreflang="en" href="https://llherrerap.github.io/portafolio/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="[[Liliana Herrera, desarrolladora de software|Liliana Herrera, software developer]]">
+  <meta property="og:description" content="[[Ingeniera de sistemas especializada en backend, bases de datos y Go.|Systems engineer who specializes in backend, databases and Go.]]">
+  <meta property="og:url" content="https://llherrerap.github.io/portafolio/[[|en/]]">
+  <meta property="og:image" content="https://llherrerap.github.io/portafolio/assets/img/[[og-es|og-en]].png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="{{root}}assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="{{root}}assets/fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{root}}assets/style.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="{{root}}assets/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">[[Saltar al contenido|Skip to content]]</a>
+
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="#inicio">
+        <svg viewBox="0 0 100 100" width="44" height="44" aria-hidden="true">
+          <path d="M50 6 94 50 50 94 6 50Z" fill="none" stroke="currentColor" stroke-width="4"/>
+          <path d="M50 2 71 14 45 36 30 23Z" fill="currentColor"/>
+          <path d="M27 24 37 33V72H62Q70 72 74 66L82 75Q74 84 61 84H27Z" fill="#FF8A85"/>
+        </svg>
+        Liliana Herrera
+      </a>
+
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="[[Abrir menú|Open menu]]" data-open="[[Abrir menú|Open menu]]" data-close="[[Cerrar menú|Close menu]]">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="menu" class="menu" aria-label="[[Principal|Main]]">
+        <ul class="links">
+          <li><a href="#experiencia">[[Experiencia|Experience]]</a></li>
+          <li><a href="#stack">Stack</a></li>
+          <li><a href="#proyectos">[[Proyectos|Projects]]</a></li>
+          <li><a href="#formacion">[[Formación|Education]]</a></li>
+          <li><a href="#contacto">[[Contacto|Contact]]</a></li>
+        </ul>
+        <div class="lang">
+          <a href="{{root}}./" lang="es" hreflang="es"[[ aria-current="page"|]]>Español</a>
+          <a href="{{root}}en/" lang="en" hreflang="en"[[| aria-current="page"]]>English</a>
+        </div>
+        <ul class="social">
+          <li><a href="https://www.linkedin.com/in/lherrerap/">LinkedIn</a></li>
+          <li><a href="https://github.com/llherrerap">GitHub</a></li>
+          <li><a href="https://wa.me/573503406870">WhatsApp</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section id="inicio" class="hero">
+      <div class="wrap hero-grid">
+        <div class="intro">
+          <h1>[[Hola, soy Liliana, desarrolladora de software|Hi, I'm Liliana, a software developer]]</h1>
+          <p class="lead">[[Soy ingeniera de sistemas y me especializo en backend: programación, bases de datos y todo lo que una aplicación necesita para funcionar por dentro.|I'm a systems engineer who specializes in backend: programming, databases and everything an application needs to work on the inside.]]</p>
+          <p class="actions">
+            <a class="btn" href="#experiencia">[[Ver experiencia|See my experience]]</a>
+            <a class="btn light" href="#contacto">[[Escríbeme|Get in touch]]</a>
+          </p>
+        </div>
+
+        <div class="scene" role="img" aria-label="[[Consola con un programa en Go que imprime «Hola, soy Liliana», junto a una gráfica de Datadog|Console with a Go program that prints “Hi, I'm Liliana”, next to a Datadog chart]]">
+          <div class="console">
+            <div class="console-bar"><i></i><i></i><i></i><img src="{{root}}assets/img/go.svg" width="112" height="42" alt=""></div>
+<pre class="code"><b>type</b> <u>Dev</u> <b>struct</b>{ [[Nombre, Rol|Name, Role]] <u>string</u> }
+
+<b>func</b> (d <u>Dev</u>) <u>[[Saludar|Greet]]</u>() <u>string</u> {
+    <b>return</b> <q>"[[Hola, soy |Hi, I'm ]]"</q> + d.[[Nombre|Name]]
+}
+
+<b>func</b> <u>main</u>() {
+    [[yo|me]] := <u>Dev</u>{<q>"Liliana"</q>, <q>"Backend"</q>}
+    fmt.<u>Println</u>([[yo|me]].<u>[[Saludar|Greet]]</u>())
+}</pre>
+<pre class="output"><span>$ go run .</span>
+[[Hola, soy Liliana|Hi, I'm Liliana]]</pre>
+          </div>
+          <div class="metric">
+            <p><img src="{{root}}assets/img/datadog.svg" width="46" height="46" alt="">Datadog</p>
+            <svg viewBox="0 0 270 80" aria-hidden="true">
+              <path d="M5 72 45 50 80 60 122 24 158 42 205 10 265 24" pathLength="1" fill="none" stroke="#0075B8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="205" cy="10" r="9" fill="#FF8A85"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiencia" class="band">
+      <div class="wrap">
+        <h2>[[Experiencia|Experience]]</h2>
+        <article class="now">
+          <div>
+            <p class="date">[[Desde abril de 2024|Since April 2024]]</p>
+            <h3>Mercado Libre</h3>
+            <p class="role">Software Engineer</p>
+          </div>
+          <p class="lead">[[Desarrollo backend en Go para el sector de inversiones de Mercado Pago, en distintos proyectos.|Backend development in Go for the investments area of Mercado Pago, across several projects.]]</p>
+        </article>
+        <div class="jobs">
+          <article>
+            <p class="date">[[Febrero de 2022 a mayo de 2024|February 2022 to May 2024]]</p>
+            <h3>[[Red de Investigaciones de Tecnología Avanzada (RITA)|Advanced Technology Research Network (RITA)]]</h3>
+            <p class="role">[[Desarrolladora de software|Software developer]]</p>
+            <p>[[Desarrollé software para proyectos de investigación y procesos de la Universidad Distrital. Mantuve el sitio web, la intranet y la extranet de la red, di soporte a sus aplicaciones y capacité a la comunidad académica.|I built software for research projects and internal processes at the Universidad Distrital. I maintained the network's website, intranet and extranet, supported its applications and trained the academic community.]]</p>
+          </article>
+          <article>
+            <p class="date">[[Febrero a diciembre de 2023|February to December 2023]]</p>
+            <h3>Universidad Distrital Francisco José de Caldas</h3>
+            <p class="role">[[Profesora de TI|IT teacher]]</p>
+            <p>[[Enseñé desarrollo web backend con Node.js, Git y bases de datos relacionales, desde la creación de servidores hasta la gestión de los datos.|I taught backend web development with Node.js, Git and relational databases, from creating servers to managing the data.]]</p>
+          </article>
+          <article>
+            <p class="date">[[Octubre de 2021 a febrero de 2022|October 2021 to February 2022]]</p>
+            <h3>Cobiscorp</h3>
+            <p class="role">[[Ingeniera de desarrollo|Development engineer]]</p>
+            <p>[[Corregí errores reproduciendo los casos que reportaban otros equipos. Probé funcionalidades, generé los instaladores del producto y actualicé su documentación.|I fixed bugs by reproducing the cases other teams reported. I tested features, built the product installers and kept its documentation up to date.]]</p>
+          </article>
+          <article>
+            <p class="date">[[Marzo de 2021 a marzo de 2022|March 2021 to March 2022]]</p>
+            <h3>[[Universidad Distrital, Unidad de Extensión|Universidad Distrital, Extension Unit]]</h3>
+            <p class="role">[[Monitora académica|Academic assistant]]</p>
+            <p>[[Administré la página web de la unidad y me encargué de su buen funcionamiento.|I managed the unit's website and kept it running well.]]</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack" class="band navy">
+      <div class="wrap">
+        <h2>[[Con qué trabajo|What I work with]]</h2>
+        <div class="tiles">
+          <div class="mint">
+            <h3>[[Go y otros lenguajes|Go and other languages]]</h3>
+            <p>[[Java, JavaScript, PHP y Python|Java, JavaScript, PHP and Python]]</p>
+          </div>
+          <div class="yellow">
+            <h3>[[Todo tipo de datos|All kinds of data]]</h3>
+            <p>[[Relacionales (MySQL, PostgreSQL, Oracle), NoSQL, KVS y series de tiempo|Relational (MySQL, PostgreSQL, Oracle), NoSQL, KVS and time series]]</p>
+          </div>
+          <div class="peach">
+            <h3>[[Ojos en producción|Eyes on production]]</h3>
+            <p>[[Telemetría con Datadog y Grafana|Telemetry with Datadog and Grafana]]</p>
+          </div>
+        </div>
+        <p class="lead">[[También uso Node.js, Express, Laravel, Drupal, Git, HTML y CSS.|I also use Node.js, Express, Laravel, Drupal, Git, HTML and CSS.]]</p>
+      </div>
+    </section>
+
+    <section id="proyectos" class="band">
+      <div class="wrap">
+        <h2>[[Proyectos|Projects]]</h2>
+        <article class="card wide">
+          <img src="{{root}}assets/img/museo-1340.webp" srcset="{{root}}assets/img/museo-700.webp 700w, {{root}}assets/img/museo-1340.webp 1340w" sizes="(min-width: 860px) 60vw, 92vw" width="1340" height="636" alt="[[Portada del museo virtual sobre un paisaje de montañas cultivadas|Home page of the virtual museum over a landscape of farmed mountains]]" loading="lazy">
+          <div>
+            <h3><a href="https://rita.udistrital.edu.co/pedagogiadelamemoria/">[[Museo Pedagogía de la Memoria|Pedagogy of Memory Museum]]</a></h3>
+            <p>[[Museo virtual que relata las experiencias de estudiantes y docentes rurales de Colombia durante el conflicto armado. Hecho para la convocatoria 872 de 2020 del Ministerio de Ciencia.|Virtual museum that tells the experiences of rural students and teachers in Colombia during the armed conflict. Made for call 872 of 2020 by the Ministry of Science.]]</p>
+            <p class="tech">PHP, WordPress, JavaScript, MySQL</p>
+          </div>
+        </article>
+        <div class="pair">
+          <article class="card">
+            <img src="{{root}}assets/img/finanzapp-1340.webp" srcset="{{root}}assets/img/finanzapp-700.webp 700w, {{root}}assets/img/finanzapp-1340.webp 1340w" sizes="(min-width: 860px) 46vw, 92vw" width="1340" height="612" alt="[[Portada de FinanzApp en negro y verde|FinanzApp home page in black and green]]" loading="lazy">
+            <div>
+              <h3><a href="https://github.com/llherrerap/Proyecto-finanzapp">FinanzApp</a></h3>
+              <p>[[Prototipo que analiza los ingresos y egresos de una persona para ayudarla a cumplir sus metas de ahorro.|Prototype that analyzes a person's income and expenses to help them reach their savings goals.]]</p>
+              <p class="tech">Node.js, React, Power BI</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="{{root}}assets/img/busca-flores-1340.webp" srcset="{{root}}assets/img/busca-flores-700.webp 700w, {{root}}assets/img/busca-flores-1340.webp 1340w" sizes="(min-width: 860px) 46vw, 92vw" width="1340" height="628" alt="[[Tablero del juego Busca flores con flores y números|Flowersweeper game board with flowers and numbers]]" loading="lazy">
+            <div>
+              <h3><a href="https://llherrerap.github.io/buscaflores/">[[Busca flores|Flowersweeper]]</a></h3>
+              <p>[[Juego web con las reglas del buscaminas.|Web game with the rules of Minesweeper.]]</p>
+              <p class="tech">JavaScript, HTML, CSS</p>
+            </div>
+          </article>
+        </div>
+        <ul class="rows">
+          <li>
+            <h3><a href="https://rita.udistrital.edu.co/">[[Sitio web RITA|RITA website]]</a></h3>
+            <p>[[Actualización del sitio de la red de investigación, con mejoras de seguridad y conexión a su intranet.|Update of the research network's site, with security improvements and a connection to its intranet.]]</p>
+            <p class="tech">Drupal, JavaScript, PostgreSQL</p>
+          </li>
+          <li>
+            <h3><a href="https://rita.udistrital.edu.co/plantilla/SobreNosotros#productos">Scraping GrupLAC</a></h3>
+            <p>[[Lleva la producción académica de los grupos de investigación desde GrupLAC hasta sus sitios web.|Brings the academic output of research groups from GrupLAC to their websites.]]</p>
+            <p class="tech">Python, PHP, Drupal</p>
+          </li>
+          <li>
+            <h3><a href="https://github.com/llherrerap/veterinaria">[[Veterinaria API REST|Veterinary REST API]]</a></h3>
+            <p>[[API que gestiona mascotas, médicos veterinarios y citas.|API that manages pets, veterinarians and appointments.]]</p>
+            <p class="tech">Node.js, Express, MySQL</p>
+          </li>
+          <li>
+            <h3><a href="https://rita.udistrital.edu.co/plantilla/">[[Plantilla Drupal|Drupal template]]</a></h3>
+            <p>[[Plantilla para los sitios de grupos, unidades y semilleros de investigación de la universidad.|Template for the websites of the university's research groups, units and student research teams.]]</p>
+            <p class="tech">Drupal, Bootstrap, MySQL</p>
+          </li>
+          <li>
+            <h3><a href="https://rita.udistrital.edu.co/soporte2/upload/">[[Solicitudes RITA|RITA requests]]</a></h3>
+            <p>[[Sistema de solicitudes de la red, construido sobre osTicket.|The network's request system, built on osTicket.]]</p>
+            <p class="tech">PHP, MySQL, JavaScript</p>
+          </li>
+          <li>
+            <h3><a href="https://iris.portaloas.udistrital.edu.co/">[[Solicitudes y trámites IRIS|IRIS requests and procedures]]</a></h3>
+            <p>[[Sistema de solicitudes y trámites para la Universidad Distrital, construido sobre osTicket.|Requests and procedures system for the Universidad Distrital, built on osTicket.]]</p>
+            <p class="tech">PHP, MySQL, JavaScript</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="formacion" class="band yellow">
+      <div class="wrap study">
+        <h2>[[Formación|Education]]</h2>
+        <ul>
+          <li>
+            <h3>[[Diplomado en Arquitectura y Calidad de Software|Diploma course in Software Architecture and Quality]]</h3>
+            <p>[[Universidad Nacional de Colombia, agosto a diciembre de 2026|Universidad Nacional de Colombia, August to December 2026]]</p>
+          </li>
+          <li>
+            <h3>[[Ingeniería de Sistemas|Systems Engineering]]</h3>
+            <p>[[Universidad Distrital Francisco José de Caldas, 2017 a 2022|Universidad Distrital Francisco José de Caldas, 2017 to 2022]]</p>
+          </li>
+          <li>
+            <h3>[[Programación con Python|Programming with Python]]</h3>
+            <p>[[Certificación|Certification]]</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="band mint">
+    <div class="wrap">
+      <h2 class="big">[[¿Hablamos?|Shall we talk?]]</h2>
+      <p class="mail"><a href="mailto:llherrerapo@gmail.com">llherrerapo@gmail.com</a></p>
+      <ul class="social">
+        <li><a href="https://www.linkedin.com/in/lherrerap/">LinkedIn</a></li>
+        <li><a href="https://github.com/llherrerap">GitHub</a></li>
+        <li><a href="https://wa.me/573503406870">WhatsApp</a></li>
+      </ul>
+      <p>Bogotá, Colombia</p>
+    </div>
+  </footer>
+</body>
+</html>
