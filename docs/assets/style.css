@@ -271,7 +271,8 @@ h3 { font-size: 23px; line-height: 1.2; }
 .contacts a:hover { background: #8fd9c8; color: var(--navy); }
 .contacts svg { flex: none; width: 22px; height: 22px; fill: currentColor; }
 .contacts svg .line { fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
-.foot h2 { margin-top: 14px; color: #fff; font-size: 15px; font-weight: 500; line-height: 1.4; letter-spacing: normal; opacity: 0.85; }
+.foot h2 { margin-bottom: 18px; color: #fff; font-size: clamp(26px, 3vw, 34px); line-height: 1.2; }
+.foot .city { margin-top: 14px; font-size: 15px; opacity: 0.85; }
 .foot :focus-visible { outline-color: var(--yellow); }
 @media (min-width: 640px) { .contacts { display: flex; justify-content: center; } .contacts a { padding-inline: 20px; } }
 
