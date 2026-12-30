@@ -99,8 +99,15 @@ if (track) {
     thumb.style.width = `${(track.clientWidth / track.scrollWidth) * 100}%`;
     thumb.style.left = `${(track.scrollLeft / track.scrollWidth) * 100}%`;
   };
-  prev.addEventListener("click", () => track.scrollBy({ left: -step() }));
-  next.addEventListener("click", () => track.scrollBy({ left: step() }));
+  // Avanza de a tantas tarjetas como se ven completas (dos en pantallas anchas)
+  const move = (direction) => {
+    const size = Math.max(1, Math.floor((track.clientWidth + parseFloat(getComputedStyle(track).columnGap)) / step() + 0.05));
+    const current = track.scrollLeft / step();
+    const page = direction > 0 ? Math.floor(current / size + 0.05) + 1 : Math.ceil(current / size - 0.05) - 1;
+    track.scrollTo({ left: page * size * step() });
+  };
+  prev.addEventListener("click", () => move(-1));
+  next.addEventListener("click", () => move(1));
   track.addEventListener("scroll", update, { passive: true });
   addEventListener("resize", update);
   update();
