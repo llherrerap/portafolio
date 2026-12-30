@@ -200,7 +200,7 @@ h3 { font-size: 23px; line-height: 1.2; }
 .carousel { margin-top: clamp(28px, 4vw, 48px); }
 .track { display: flex; scroll-behavior: smooth; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: 26px; }
 .track::-webkit-scrollbar { display: none; }
-.slide { position: relative; display: flex; flex: 0 0 86%; flex-direction: column; align-items: flex-start; box-sizing: border-box; scroll-snap-align: start; padding: 18px; border-radius: 26px; color: var(--navy); }
+.slide { position: relative; display: flex; flex: 0 0 100%; flex-direction: column; align-items: flex-start; box-sizing: border-box; scroll-snap-align: start; padding: 18px; border-radius: 26px; color: var(--navy); }
 .slide.sun { background: #fbe74d; }
 .slide.mint { background: #c9f2ea; }
 .slide.lilac { background: #e5defc; }
