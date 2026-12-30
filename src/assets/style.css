@@ -197,29 +197,33 @@ h3 { font-size: 23px; line-height: 1.2; }
 .layer i { padding: 0; font: 500 17px/62px "JetBrains Mono", monospace; }
 
 /* Proyectos */
-.showcase { margin-top: clamp(28px, 4vw, 48px); padding: 16px; border-radius: 28px; background: var(--navy); color: #fff; }
-.tabs { display: none; }
-.js .tabs { display: flex; gap: 8px; overflow-x: auto; margin-bottom: 16px; padding: 3px; scrollbar-width: none; }
-.tabs button { flex: none; padding: 10px 18px; border: 2px solid #2a5a7d; border-radius: 30px; background: none; color: #fff; font: inherit; text-align: left; cursor: pointer; transition: background 0.2s, color 0.2s; }
-.tabs button:hover { border-color: #fbe74d; }
-.tabs [aria-selected="true"] { border-color: #fbe74d; background: #fbe74d; color: #08007b; font-weight: 700; }
-.showcase :focus-visible { outline-color: var(--yellow); }
-.panels { display: grid; gap: 40px; min-width: 0; touch-action: pan-y; }
-.panel { min-width: 0; }
-.window { overflow: hidden; border-radius: 16px; background: #fff; }
-.dots { display: flex; gap: 6px; padding: 9px 12px; }
-.dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--coral); }
-.dots i:nth-child(2) { background: var(--yellow); }
-.dots i:nth-child(3) { background: #8fd9c8; }
-.shot { aspect-ratio: 1.75; }
+.carousel { margin-top: clamp(28px, 4vw, 48px); }
+.track { display: flex; scroll-behavior: smooth; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: 26px; }
+.track::-webkit-scrollbar { display: none; }
+.slide { position: relative; display: flex; flex: 0 0 86%; flex-direction: column; align-items: flex-start; box-sizing: border-box; scroll-snap-align: start; padding: 18px; border-radius: 26px; color: var(--navy); }
+.slide.sun { background: #fbe74d; }
+.slide.mint { background: #c9f2ea; }
+.slide.lilac { background: #e5defc; }
+.slide.sky { background: #d3eafd; }
+.slide.peach { background: #ffd9ce; }
+.shot { width: 100%; aspect-ratio: 1.9; overflow: hidden; border-radius: 14px; background: #fff; }
+.shot img { width: 100%; height: 100%; object-fit: cover; object-position: left top; }
 .shot img[src$="talentos.webp"] { object-fit: contain; object-position: top; background: #015081; }
 .shot img[src$="rita.webp"] { object-position: center top; }
 .shot img[src$="iris.webp"] { object-fit: contain; object-position: top; }
-.shot img { width: 100%; height: 100%; object-fit: cover; object-position: left top; }
-.panel h3 { margin-block: 18px 8px; color: #fff; font-size: clamp(23px, 2.8vw, 32px); line-height: 1.15; }
-.panel .tech { margin-block: 10px 0; color: #c9f2ea; }
-.panel .more { display: inline-block; margin-top: 16px; text-decoration: none; }
-.panel .more:hover { background: #fbe74d; }
+.shot img[src$="inversiones.svg"] { object-position: center; }
+.slide h3 { margin-block: 16px 8px; font-size: clamp(22px, 2.4vw, 28px); line-height: 1.15; }
+.slide p { line-height: 1.45; }
+.slide .tech { margin-block: 10px 16px; color: var(--navy); }
+.slide .more { margin-top: auto; text-decoration: none; }
+.slide .more:hover { background: var(--navy); color: #fff; }
+.controls { display: none; }
+.js .controls { display: flex; justify-content: center; align-items: center; gap: 18px; margin-top: 20px; }
+.controls button { display: grid; place-content: center; flex: none; width: 46px; height: 46px; padding: 0; border: 0; border-radius: 50%; background: var(--navy); cursor: pointer; }
+.controls button:disabled { opacity: 0.3; cursor: default; }
+.controls svg { width: 22px; height: 22px; fill: none; stroke: #fff; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.progress { position: relative; width: min(220px, 40vw); height: 6px; overflow: hidden; border-radius: 6px; background: var(--line); }
+.progress i { position: absolute; inset-block: 0; left: 0; width: 30%; border-radius: 6px; background: var(--navy); }
 .others { margin-top: clamp(40px, 5vw, 64px); font-size: clamp(24px, 2.6vw, 30px); }
 .rows h3 a { text-decoration-thickness: 2px; text-decoration-color: var(--line); }
 .rows h3 a::after { content: ""; position: absolute; inset: 0; }
@@ -252,12 +256,8 @@ footer .social { margin-bottom: 12px; }
   .study { grid-template-columns: 1fr 2fr; }
 }
 
-@media (min-width: 860px) {
-  .showcase { padding: 26px; }
-  .js .showcase { display: grid; grid-template-columns: 260px 1fr; gap: 26px; align-items: start; }
-  .js .tabs { flex-direction: column; margin: 0; }
-  .tabs button { padding: 15px 18px; border-radius: 16px; font-size: 19px; }
-  .shot { aspect-ratio: 2.1; }
+@media (min-width: 700px) {
+  .slide { flex-basis: 47%; padding: 20px; }
 }
 
 @media (min-width: 1000px) {

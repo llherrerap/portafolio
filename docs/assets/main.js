@@ -86,42 +86,22 @@ if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
   requestAnimationFrame(type);
 }
 
-// Selector de proyectos: un panel visible a la vez, con clic, flechas o deslizando
-const tabs = [...document.querySelectorAll('.tabs [role="tab"]')];
-const panels = tabs.map((tab) => document.getElementById(tab.getAttribute("aria-controls")));
-let selected = 0;
-
-function select(index) {
-  selected = (index + tabs.length) % tabs.length;
-  tabs.forEach((tab, i) => {
-    tab.setAttribute("aria-selected", i === selected);
-    tab.tabIndex = i === selected ? 0 : -1;
-    panels[i].hidden = i !== selected;
-  });
-  const tab = tabs[selected];
-  const list = tab.parentElement;
-  list.scrollTo({ left: tab.offsetLeft - list.offsetLeft - 16 });
-}
-
-if (tabs.length) {
-  select(0);
-  tabs.forEach((tab, i) => {
-    tab.addEventListener("click", () => select(i));
-    tab.addEventListener("keydown", (event) => {
-      const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[event.key];
-      if (!step) return;
-      event.preventDefault();
-      select(selected + step);
-      tabs[selected].focus();
-    });
-  });
-
-  const area = document.querySelector(".panels");
-  let from;
-  area.addEventListener("touchstart", (event) => (from = event.touches[0]), { passive: true });
-  area.addEventListener("touchend", (event) => {
-    const x = event.changedTouches[0].clientX - from.clientX;
-    const y = event.changedTouches[0].clientY - from.clientY;
-    if (Math.abs(x) > 50 && Math.abs(x) > Math.abs(y)) select(selected + (x < 0 ? 1 : -1));
-  }, { passive: true });
+// Carrusel de proyectos: flechas y barra de avance
+const track = document.querySelector(".track");
+if (track) {
+  const [prev, next] = ["prev", "next"].map((name) => document.querySelector(`.controls .${name}`));
+  const thumb = document.querySelector(".progress i");
+  const step = () => track.firstElementChild.offsetWidth + parseFloat(getComputedStyle(track).columnGap);
+  const update = () => {
+    const max = track.scrollWidth - track.clientWidth;
+    prev.disabled = track.scrollLeft < 2;
+    next.disabled = track.scrollLeft > max - 2;
+    thumb.style.width = `${(track.clientWidth / track.scrollWidth) * 100}%`;
+    thumb.style.left = `${(track.scrollLeft / track.scrollWidth) * 100}%`;
+  };
+  prev.addEventListener("click", () => track.scrollBy({ left: -step() }));
+  next.addEventListener("click", () => track.scrollBy({ left: step() }));
+  track.addEventListener("scroll", update, { passive: true });
+  addEventListener("resize", update);
+  update();
 }
