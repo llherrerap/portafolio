@@ -118,6 +118,8 @@ h3 { font-size: 23px; line-height: 1.2; }
 .hero { background: var(--mint); color: var(--navy); overflow: clip; }
 .hero-grid { display: grid; gap: 40px; align-content: center; min-height: calc(100vh - var(--bar)); min-height: calc(100svh - var(--bar)); padding-block: 36px 56px; }
 .intro { display: grid; gap: 22px; align-content: center; justify-items: start; }
+.nowrap { white-space: nowrap; }
+.smile { display: inline-block; width: 0.82em; height: 0.82em; vertical-align: -0.08em; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .btn { display: inline-block; padding: 13px 24px; border-radius: 28px; background: var(--navy); color: #fff; font-size: 17px; font-weight: 700; text-decoration: none; transition: background 0.2s; }
 .btn:hover { background: var(--blue); }
@@ -211,6 +213,11 @@ footer .social { margin-bottom: 12px; }
   .hero-grid { grid-template-columns: 0.88fr 1fr; gap: 64px; padding-block: clamp(12px, 3svh, 40px) clamp(20px, 5svh, 72px); }
   /* En ventanas bajas la consola se reduce para que la portada quepa completa */
   .console { font-size: clamp(11px, min(3.7cqi, 2.3svh), 18px); }
+}
+
+@media (min-width: 1000px) and (max-height: 700px) {
+  .intro { gap: 14px; }
+  .intro .lead { font-size: 17px; line-height: 1.38; }
 }
 
 @media (min-width: 1000px) and (max-width: 1160px) {
