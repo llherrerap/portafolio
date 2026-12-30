@@ -281,9 +281,13 @@ h3 { font-size: 23px; line-height: 1.2; }
 .contacts svg { flex: none; width: 22px; height: 22px; fill: currentColor; }
 .contacts svg .line { fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
 .foot h2 { margin-bottom: 18px; color: var(--navy); font-size: clamp(26px, 3vw, 34px); line-height: 1.2; }
+/* la carita va por fuera para que la palabra quede en el centro */
+.foot h2 span { position: relative; display: inline-block; }
+.foot h2 .smile { position: absolute; left: calc(100% + 0.25em); top: 0.2em; }
 .foot .city { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 14px; font-size: 15px; opacity: 0.85; }
 .city svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
 @media (min-width: 700px) { .contacts { display: flex; justify-content: center; } .contacts a { padding-inline: 20px; } }
+@media (min-width: 900px) { .contacts { display: grid; grid-template-columns: repeat(5, 160px); } .contacts li:last-child:nth-child(odd) { grid-column: auto; } }
 
 @media (min-width: 700px) {
   .wrap { width: min(1248px, 100% - 80px); }
