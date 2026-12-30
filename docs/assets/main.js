@@ -1,8 +1,21 @@
 const root = document.documentElement;
 
-// Sombra del encabezado al bajar
+// Al bajar: sombra del encabezado y sección actual en el menú
 const header = document.querySelector(".top");
-const onScroll = () => header.classList.toggle("scrolled", scrollY > 8);
+const links = [...document.querySelectorAll(".links a")];
+const sections = links.map((link) => document.querySelector(link.hash));
+
+function onScroll() {
+  header.classList.toggle("scrolled", scrollY > 8);
+  const atEnd = scrollY > 8 && innerHeight + scrollY >= root.scrollHeight - 8;
+  const current = atEnd
+    ? sections.length - 1
+    : sections.findLastIndex((section) => section.getBoundingClientRect().top <= innerHeight * 0.4);
+  links.forEach((link, i) => {
+    if (i === current) link.setAttribute("aria-current", "true");
+    else link.removeAttribute("aria-current");
+  });
+}
 addEventListener("scroll", onScroll, { passive: true });
 onScroll();
 
