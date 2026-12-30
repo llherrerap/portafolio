@@ -7,6 +7,7 @@ const path = require("path");
 
 const src = path.join(__dirname, "src");
 const out = path.join(__dirname, "docs");
+const SITE = "https://llherrerap.github.io/portafolio/";
 const pages = [
   { file: "index.html", index: 0, root: "" },
   { file: "en/index.html", index: 1, root: "../" },
@@ -30,12 +31,19 @@ function build() {
     fs.mkdirSync(path.dirname(target), { recursive: true });
     fs.writeFileSync(target, html);
   }
+  const urls = pages.map(({ file }) => SITE + file.replace("index.html", ""));
+  const links = urls.map((url, i) => `<xhtml:link rel="alternate" hreflang="${["es", "en"][i]}" href="${url}"/>`).join("");
+  fs.writeFileSync(path.join(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${urls.map((url) => `  <url><loc>${url}</loc>${links}</url>`).join("\n")}
+</urlset>
+`);
   console.log("Sitio generado en docs/");
 }
 
 const types = {
   ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript",
-  ".svg": "image/svg+xml", ".webp": "image/webp", ".png": "image/png", ".woff2": "font/woff2",
+  ".svg": "image/svg+xml", ".xml": "application/xml", ".webp": "image/webp", ".png": "image/png", ".woff2": "font/woff2",
 };
 
 function serve(port = 3000) {
