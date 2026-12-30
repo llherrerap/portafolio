@@ -183,6 +183,7 @@ h3 { font-size: 23px; line-height: 1.2; }
 .jobs .company > div { min-width: 0; }
 .jobs article .company p { margin-bottom: 0; }
 .logo { flex: none; width: clamp(64px, 6.5vw, 88px); height: 88px; object-fit: contain; }
+.logo.colsubsidio, .logo.cobis { padding-inline: clamp(9px, 1vw, 13px); box-sizing: border-box; }
 .jobs h3 { margin-block: 6px; }
 .jobs .role { margin-bottom: 8px; color: var(--navy); }
 
