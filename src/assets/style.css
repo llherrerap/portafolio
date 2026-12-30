@@ -197,17 +197,35 @@ h3 { font-size: 23px; line-height: 1.2; }
 .layer i { padding: 0; font: 500 17px/62px "JetBrains Mono", monospace; }
 
 /* Proyectos */
-.card { position: relative; display: grid; gap: 20px; align-content: start; }
-.card img { width: 100%; height: auto; border-radius: clamp(20px, 2.2vw, 28px); background: var(--line); }
-.card p { margin-top: 8px; }
-.card h3 a, .rows h3 a { text-decoration-thickness: 2px; text-decoration-color: var(--line); }
-.card h3 a::after, .rows h3 a::after { content: ""; position: absolute; inset: 0; }
-.card:hover h3 a, .rows li:hover h3 a { text-decoration-color: var(--blue); }
-.wide { margin-block: clamp(32px, 4.5vw, 56px) clamp(36px, 4vw, 56px); }
-.wide h3 { font-size: clamp(27px, 2.8vw, 34px); line-height: 1.12; }
-.pair { display: grid; gap: 36px 48px; }
-.pair img { aspect-ratio: 2.15; object-fit: cover; }
-.rows { margin-top: clamp(36px, 4.5vw, 56px); }
+.showcase { margin-top: clamp(28px, 4vw, 48px); padding: 16px; border-radius: 28px; background: var(--navy); color: #fff; }
+.tabs { display: none; }
+.js .tabs { display: flex; gap: 8px; overflow-x: auto; margin-bottom: 16px; padding: 3px; scrollbar-width: none; }
+.tabs button { flex: none; padding: 10px 18px; border: 2px solid #2a5a7d; border-radius: 30px; background: none; color: #fff; font: inherit; text-align: left; cursor: pointer; transition: background 0.2s, color 0.2s; }
+.tabs button:hover { border-color: #fbe74d; }
+.tabs [aria-selected="true"] { border-color: #fbe74d; background: #fbe74d; color: #08007b; font-weight: 700; }
+.showcase :focus-visible { outline-color: var(--yellow); }
+.panels { display: grid; gap: 40px; min-width: 0; touch-action: pan-y; }
+.panel { min-width: 0; }
+.window { overflow: hidden; border-radius: 16px; background: #fff; }
+.dots { display: flex; gap: 6px; padding: 9px 12px; }
+.dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--coral); }
+.dots i:nth-child(2) { background: var(--yellow); }
+.dots i:nth-child(3) { background: #8fd9c8; }
+.shot { aspect-ratio: 1.75; }
+.shot img[src$="talentos.webp"] { object-fit: contain; object-position: top; background: #015081; }
+.shot img[src$="iris.webp"] { object-fit: contain; object-position: top; }
+.shot img, .brandmark { width: 100%; height: 100%; object-fit: cover; object-position: left top; }
+.brandmark { display: grid; place-content: center; gap: 6px; padding: 16px; background: #c9f2ea; color: var(--navy); font-size: 56px; font-weight: 800; line-height: 1; text-align: center; }
+.brandmark small { font-size: 15px; font-weight: 500; line-height: 1.3; }
+.panel h3 { margin-block: 18px 8px; color: #fff; font-size: clamp(23px, 2.8vw, 32px); line-height: 1.15; }
+.panel .tech { margin-block: 10px 0; color: #c9f2ea; }
+.panel .more { display: inline-block; margin-top: 16px; text-decoration: none; }
+.panel .more:hover { background: #fbe74d; }
+.others { margin-top: clamp(40px, 5vw, 64px); font-size: clamp(24px, 2.6vw, 30px); }
+.rows h3 a { text-decoration-thickness: 2px; text-decoration-color: var(--line); }
+.rows h3 a::after { content: ""; position: absolute; inset: 0; }
+.rows li:hover h3 a { text-decoration-color: var(--blue); }
+.rows { margin-top: 20px; }
 .rows li { position: relative; display: grid; gap: 6px 32px; padding-block: 24px; border-top: 2px solid var(--line); }
 
 /* Formación y contacto */
@@ -228,12 +246,19 @@ footer .social { margin-bottom: 12px; }
 
 @media (min-width: 860px) {
   .now { grid-template-columns: 1fr 2fr; gap: 64px; }
-  .jobs, .pair { grid-template-columns: 1fr 1fr; }
+  .jobs { grid-template-columns: 1fr 1fr; }
   .layer { grid-template-columns: 190px 1fr; align-items: center; }
-  .wide { grid-template-columns: 1.7fr 1fr; gap: 48px; align-items: center; }
   .rows li { grid-template-columns: 330px 1fr 270px; }
   .rows .tech { padding-top: 2px; }
   .study { grid-template-columns: 1fr 2fr; }
+}
+
+@media (min-width: 860px) {
+  .showcase { padding: 26px; }
+  .js .showcase { display: grid; grid-template-columns: 260px 1fr; gap: 26px; align-items: start; }
+  .js .tabs { flex-direction: column; margin: 0; }
+  .tabs button { padding: 15px 18px; border-radius: 16px; font-size: 19px; }
+  .shot { aspect-ratio: 2.1; }
 }
 
 @media (min-width: 1000px) {
