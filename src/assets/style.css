@@ -243,6 +243,8 @@ footer .social { margin-bottom: 12px; }
 /* En celulares la portada muestra solo el texto */
 @media (max-width: 699px) {
   .scene { display: none; }
+  /* Cubre también el espacio que aparece cuando se esconde la barra del navegador */
+  .hero-grid { min-height: calc(100vh - var(--bar)); min-height: calc(100lvh - var(--bar)); }
 }
 
 @media (prefers-reduced-motion: reduce) {
