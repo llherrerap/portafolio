@@ -226,11 +226,25 @@ h3 { font-size: 23px; line-height: 1.2; }
 .progress { position: relative; width: min(220px, 40vw); height: 6px; overflow: hidden; border-radius: 6px; background: var(--line); }
 .progress i { position: absolute; inset-block: 0; left: 0; width: 30%; border-radius: 6px; background: var(--navy); }
 .others { margin-top: clamp(40px, 5vw, 64px); font-size: clamp(24px, 2.6vw, 30px); }
-.rows h3 a { text-decoration-thickness: 2px; text-decoration-color: var(--line); }
-.rows h3 a::after { content: ""; position: absolute; inset: 0; }
-.rows li:hover h3 a { text-decoration-color: var(--blue); }
-.rows { margin-top: 20px; }
-.rows li { position: relative; display: grid; gap: 6px 32px; padding-block: 24px; border-top: 2px solid var(--line); }
+.acc { margin-top: 20px; }
+.acc details { border-bottom: 2px solid var(--line); }
+.acc details[open] { border-color: transparent; border-radius: 18px; background: #eef6f8; }
+.acc summary { display: flex; align-items: center; gap: 12px; padding: 14px 16px; list-style: none; cursor: pointer; }
+.acc summary::-webkit-details-marker { display: none; }
+.acc summary h3 { flex: 1; min-width: 0; margin: 0; font-size: clamp(17px, 2vw, 20px); }
+.acc summary::after { content: "+"; flex: none; width: 32px; height: 32px; border-radius: 50%; background: var(--navy); color: #fff; font-size: 22px; line-height: 31px; text-align: center; }
+.acc details[open] summary::after { content: "−"; }
+.acc summary:hover h3 { text-decoration: underline; text-decoration-color: var(--blue); text-decoration-thickness: 2px; }
+.kind { display: none; padding: 4px 12px; border-radius: 20px; color: var(--navy); font-size: 13px; font-weight: 700; }
+.kind.sun { background: #fdf0a8; }
+.kind.mint { background: #c9f2ea; }
+.kind.lilac { background: #e5defc; }
+.kind.sky { background: #d3eafd; }
+.kind.peach { background: #ffd9ce; }
+.detail { padding: 0 16px 18px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-block: 12px 16px; }
+.chips li { padding: 4px 12px; border: 1px solid var(--line); border-radius: 20px; background: #fff; font-size: 14px; }
+.acc .more { display: inline-block; background: var(--navy); color: #fff; text-decoration: none; }
 
 /* Formación y contacto */
 .study { display: grid; gap: 28px 64px; }
@@ -252,12 +266,11 @@ footer .social { margin-bottom: 12px; }
   .now { grid-template-columns: 1fr 2fr; gap: 64px; }
   .jobs { grid-template-columns: 1fr 1fr; }
   .layer { grid-template-columns: 190px 1fr; align-items: center; }
-  .rows li { grid-template-columns: 330px 1fr 270px; }
-  .rows .tech { padding-top: 2px; }
   .study { grid-template-columns: 1fr 2fr; }
 }
 
 @media (min-width: 700px) {
+  .kind { display: inline-block; }
   .slide { flex-basis: calc((100% - 18px) / 2); padding: 20px; }
   .slide:nth-child(even) { scroll-snap-align: none; }
 }
