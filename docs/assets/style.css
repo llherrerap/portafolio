@@ -209,6 +209,7 @@ h3 { font-size: 23px; line-height: 1.2; }
 .shot { width: 100%; aspect-ratio: 1.9; overflow: hidden; border-radius: 14px; background: #fff; }
 .shot img { width: 100%; height: 100%; object-fit: cover; object-position: left top; }
 .shot img[src$="talentos.webp"] { object-position: center top; }
+.shot img[src$="finanzapp.webp"],
 .shot img[src$="rita.webp"] { object-position: center top; }
 .shot img[src$="iris.webp"] { object-fit: contain; object-position: top; }
 .shot img[src$="inversiones.webp"] { object-fit: contain; object-position: center; background: #fde800; }
