@@ -7,7 +7,7 @@ const path = require("path");
 
 const src = path.join(__dirname, "src");
 const out = path.join(__dirname, "docs");
-const SITE = "https://llherrerap.github.io/portafolio/";
+const SITE = "https://lilianaherrera.dev/";
 const pages = [
   { file: "index.html", index: 0, root: "" },
   { file: "en/index.html", index: 1, root: "../" },

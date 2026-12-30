@@ -1,6 +1,6 @@
 # Portafolio de Liliana Herrera
 
-Sitio estático en español e inglés, publicado en GitHub Pages: https://llherrerap.github.io/portafolio/
+Sitio estático en español e inglés, publicado en GitHub Pages: https://lilianaherrera.dev/
 
 ## Editar
 
