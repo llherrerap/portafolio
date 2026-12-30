@@ -143,7 +143,7 @@ if (track) {
   };
   const restart = () => {
     clearInterval(timer);
-    timer = setInterval(advance, 5000);
+    timer = setInterval(advance, 3500);
   };
   play.addEventListener("click", () => {
     stopped = !stopped;
