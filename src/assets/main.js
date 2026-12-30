@@ -8,8 +8,11 @@ const sections = links.map((link) => document.querySelector(link.hash));
 function onScroll() {
   header.classList.toggle("scrolled", scrollY > 8);
   const atEnd = scrollY > 8 && innerHeight + scrollY >= root.scrollHeight - 8;
+  // Al final de la página se respeta la sección elegida en el menú, si sigue a la vista
+  const chosen = sections.findIndex((section) => `#${section.id}` === location.hash);
+  const keep = chosen >= 0 && sections[chosen].getBoundingClientRect().top >= 0;
   const current = atEnd
-    ? sections.length - 1
+    ? keep ? chosen : sections.length - 1
     : sections.findLastIndex((section) => section.getBoundingClientRect().top <= innerHeight * 0.4);
   links.forEach((link, i) => {
     if (i === current) link.setAttribute("aria-current", "true");

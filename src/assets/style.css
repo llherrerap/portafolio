@@ -49,7 +49,7 @@ h3 { font-size: 23px; line-height: 1.2; }
 :focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; border-radius: 6px; }
 
 .wrap { width: min(1248px, 100% - 40px); margin-inline: auto; }
-.band { padding-block: clamp(64px, 8vw, 104px); }
+.band { --pad: clamp(64px, 8vw, 104px); padding-block: var(--pad); scroll-margin-top: calc(20px - var(--pad)); } /* al elegir en el menú, el título queda cerca del encabezado */
 .lead { font-size: clamp(18px, 1.5vw, 21px); line-height: 1.45; }
 .mint { background: var(--mint); color: var(--navy); }
 .yellow { background: var(--yellow); color: var(--navy); }
