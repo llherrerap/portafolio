@@ -240,6 +240,11 @@ footer .social { margin-bottom: 12px; }
   .links a, .lang a { padding-inline: 12px; }
 }
 
+/* En celulares la portada muestra solo el texto */
+@media (max-width: 699px) {
+  .scene { display: none; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
