@@ -72,8 +72,8 @@ h3 { font-size: 23px; line-height: 1.2; }
 .links a, .lang a { display: block; padding: 10px 14px; text-decoration: none; }
 /* Las llaves aparecen al pasar el cursor y en la sección actual */
 .links a::before, .links a::after, .lang a::before, .lang a::after { display: inline-block; width: 0.6em; margin-inline: -0.6em 0; color: #d8433d; font: 500 1.2em/1 "JetBrains Mono", monospace; opacity: 0; transition: opacity 0.2s, transform 0.2s; }
-.links a::before, .lang a::before { content: "{" / ""; transform: translateX(-0.35em); }
-.links a::after, .lang a::after { content: "}" / ""; margin-inline: 0 -0.6em; transform: translateX(0.35em); }
+.links a::before, .lang a::before { content: "{"; content: "{" / ""; transform: translateX(-0.35em); }
+.links a::after, .lang a::after { content: "}"; content: "}" / ""; margin-inline: 0 -0.6em; transform: translateX(0.35em); }
 .menu a:is(:hover, :focus-visible, [aria-current="true"])::before, .menu a:is(:hover, :focus-visible, [aria-current="true"])::after { opacity: 1; transform: none; }
 .lang [aria-current], .menu .social { display: none; }
 
