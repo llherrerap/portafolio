@@ -18,9 +18,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/img/favicon.svg?v=3" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/style.css?v=1f6d75a3">
+  <link rel="stylesheet" href="assets/style.css?v=6a1049df">
   <script>document.documentElement.classList.add("js")</script>
-  <script src="assets/main.js?v=1f6d75a3" defer></script>
+  <script src="assets/main.js?v=6a1049df" defer></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -215,44 +215,48 @@ Hola, soy Liliana</pre>
     <section id="proyectos" class="band">
       <div class="wrap">
         <h2>Proyectos</h2>
-        <div class="showcase">
-          <div class="tabs" role="tablist" aria-label="Proyectos principales"><button type="button" role="tab" id="tab-mp" aria-controls="panel-mp">Mercado Pago</button><button type="button" role="tab" id="tab-rita" aria-controls="panel-rita">RITA</button><button type="button" role="tab" id="tab-iris" aria-controls="panel-iris">IRIS</button><button type="button" role="tab" id="tab-talentos" aria-controls="panel-talentos">Talentos</button><button type="button" role="tab" id="tab-finanzapp" aria-controls="panel-finanzapp">FinanzApp</button></div>
-          <div class="panels">
-          <article class="panel" role="tabpanel" id="panel-mp" aria-labelledby="tab-mp">
-            <div class="window"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="shot"><img src="assets/img/inversiones.svg" width="640" height="300" alt="Ilustración de una aplicación de inversiones"></div></div>
+        <div class="carousel">
+          <div class="track" id="track" role="group" tabindex="0" aria-label="Proyectos principales">
+            <article class="slide sun">
+            <div class="shot"><img src="assets/img/inversiones.svg" width="640" height="300" alt="Ilustración de una aplicación de inversiones"></div>
             <h3>Mercado Pago Inversiones</h3>
             <p>Servicios backend en Go para el área de inversiones.</p>
             <p class="tech">Go · AWS · Datadog</p>
-            
+            <a class="more" href="https://www.mercadopago.com.co/" target="_blank" rel="noopener">Ir al sitio<span class="sr"> de Mercado Pago (se abre en otra pestaña)</span></a>
           </article>
-          <article class="panel" role="tabpanel" id="panel-rita" aria-labelledby="tab-rita">
-            <div class="window"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="shot"><img src="assets/img/rita.webp" width="1340" height="649" alt="Página de inicio del sitio de RITA"></div></div>
+            <article class="slide mint">
+            <div class="shot"><img src="assets/img/rita.webp" width="1340" height="649" alt="Página de inicio del sitio de RITA"></div>
             <h3>Sitio web RITA</h3>
             <p>Actualización del sitio de la red de investigación, con mejoras de seguridad y conexión a su intranet.</p>
             <p class="tech">Drupal · JavaScript · PostgreSQL</p>
             <a class="more" href="https://rita.udistrital.edu.co/" target="_blank" rel="noopener">Ir al sitio<span class="sr"> de RITA (se abre en otra pestaña)</span></a>
           </article>
-          <article class="panel" role="tabpanel" id="panel-iris" aria-labelledby="tab-iris">
-            <div class="window"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="shot"><img src="assets/img/iris.webp" width="1144" height="612" alt="Página de inicio de IRIS"></div></div>
+            <article class="slide lilac">
+            <div class="shot"><img src="assets/img/iris.webp" width="1144" height="612" alt="Página de inicio de IRIS"></div>
             <h3>IRIS</h3>
             <p>Sistema Integrado de Solicitudes y Trámites de la Universidad Distrital Francisco José de Caldas.</p>
             <p class="tech">PHP · MySQL · JavaScript</p>
             <a class="more" href="https://iris.portaloas.udistrital.edu.co/" target="_blank" rel="noopener">Ir al sitio<span class="sr"> de IRIS (se abre en otra pestaña)</span></a>
           </article>
-          <article class="panel" role="tabpanel" id="panel-talentos" aria-labelledby="tab-talentos">
-            <div class="window"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="shot"><img src="assets/img/talentos.webp" width="960" height="360" alt="Página de inicio de la Escuela de Arte Talentos"></div></div>
+            <article class="slide sky">
+            <div class="shot"><img src="assets/img/talentos.webp" width="960" height="360" alt="Página de inicio de la Escuela de Arte Talentos"></div>
             <h3>Escuela de Arte Talentos</h3>
             <p>Sitio web institucional que la Escuela administra por sí misma.</p>
             <p class="tech">Drupal</p>
             <a class="more" href="https://www.artetalentos.com/" target="_blank" rel="noopener">Ir al sitio<span class="sr"> de Escuela de Arte Talentos (se abre en otra pestaña)</span></a>
           </article>
-          <article class="panel" role="tabpanel" id="panel-finanzapp" aria-labelledby="tab-finanzapp">
-            <div class="window"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="shot"><img src="assets/img/finanzapp-1340.webp" width="1340" height="612" alt="Portada de FinanzApp en negro y verde"></div></div>
+            <article class="slide peach">
+            <div class="shot"><img src="assets/img/finanzapp-1340.webp" width="1340" height="612" alt="Portada de FinanzApp en negro y verde"></div>
             <h3>FinanzApp</h3>
             <p>Proyecto de grado: analiza ingresos y egresos para ayudar a cumplir metas de ahorro.</p>
             <p class="tech">Node.js · React · Power BI</p>
             <a class="more" href="https://github.com/llherrerap/Proyecto-finanzapp" target="_blank" rel="noopener">Ver código<span class="sr"> de FinanzApp (se abre en otra pestaña)</span></a>
           </article>
+          </div>
+          <div class="controls">
+            <button type="button" class="prev" aria-label="Proyecto anterior" aria-controls="track"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <div class="progress" aria-hidden="true"><i></i></div>
+            <button type="button" class="next" aria-label="Proyecto siguiente" aria-controls="track"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
           </div>
         </div>
         <h3 class="others">Otros proyectos</h3>
