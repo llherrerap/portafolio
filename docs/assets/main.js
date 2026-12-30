@@ -108,6 +108,45 @@ if (track) {
   };
   prev.addEventListener("click", () => move(-1));
   next.addEventListener("click", () => move(1));
+  // Avance automático: se detiene con el cursor, el teclado o el dedo, y fuera de pantalla
+  const carousel = document.querySelector(".carousel");
+  const play = carousel.querySelector(".play");
+  let stopped = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let hovering = false;
+  let visible = false;
+  let wait = 0;
+  let timer;
+  const paint = () => {
+    play.classList.toggle("stopped", stopped);
+    play.setAttribute("aria-label", stopped ? play.dataset.play : play.dataset.pause);
+  };
+  const advance = () => {
+    if (stopped || hovering || !visible || document.hidden || Date.now() < wait) return;
+    if (carousel.querySelector(":focus-visible")) return;
+    if (next.disabled) track.scrollTo({ left: 0 });
+    else move(1);
+  };
+  const restart = () => {
+    clearInterval(timer);
+    timer = setInterval(advance, 5000);
+  };
+  play.addEventListener("click", () => {
+    stopped = !stopped;
+    paint();
+    restart();
+  });
+  carousel.addEventListener("pointerenter", (event) => (hovering = event.pointerType === "mouse"));
+  carousel.addEventListener("pointerleave", () => (hovering = false));
+  ["touchstart", "touchend", "wheel"].forEach((type) =>
+    track.addEventListener(type, () => (wait = Date.now() + 8000), { passive: true })
+  );
+  [prev, next].forEach((button) => button.addEventListener("click", restart));
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    if (visible) restart();
+  }, { threshold: 0.5 }).observe(track);
+  paint();
+
   track.addEventListener("scroll", update, { passive: true });
   addEventListener("resize", update);
   update();
