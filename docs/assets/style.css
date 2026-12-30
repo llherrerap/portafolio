@@ -183,15 +183,7 @@ h3 { font-size: 23px; line-height: 1.2; }
 .cover:focus-visible { outline: none; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .jobs .company { display: flex; flex-wrap: nowrap; align-items: center; gap: 16px; margin-bottom: 12px; }
-.jobs .company > div { min-width: 0; flex: 1; }
-.jobs details { width: 100%; }
-.jobs summary { display: block; position: relative; padding-right: 44px; list-style: none; cursor: pointer; }
-.jobs summary::-webkit-details-marker { display: none; }
-.jobs summary::after { content: "+"; position: absolute; top: 50%; right: 0; transform: translateY(-50%); width: 32px; height: 32px; border-radius: 50%; background: var(--navy); color: #fff; font-size: 22px; line-height: 31px; text-align: center; }
-.jobs details[open] summary::after { content: "−"; }
-.jobs summary .company { margin-bottom: 0; }
-.jobs details > p { margin-top: 14px; }
-.jobs details .more { display: inline-block; text-decoration: none; }
+.jobs .company > div { min-width: 0; }
 .jobs article .company p { margin-bottom: 0; }
 .logo { flex: none; width: clamp(64px, 6.5vw, 88px); height: 88px; object-fit: contain; }
 .logo.colsubsidio, .logo.cobis { padding-inline: clamp(9px, 1vw, 13px); box-sizing: border-box; }
@@ -310,7 +302,7 @@ h3 { font-size: 23px; line-height: 1.2; }
 
 @media (min-width: 860px) {
   .now { grid-template-columns: 1fr 2fr; gap: 64px; }
-  .jobs { grid-template-columns: 1fr 1fr; align-items: start; }
+  .jobs { grid-template-columns: 1fr 1fr; }
   .layer { grid-template-columns: 190px 1fr; align-items: center; }
   .study ul { grid-template-columns: 1fr 1fr; }
   .study .courses ul { grid-template-columns: 1fr; }
@@ -349,4 +341,24 @@ h3 { font-size: 23px; line-height: 1.2; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+
+/* Experiencias anteriores: desplegables solo en celular */
+.job-toggle { display: none; }
+@media (max-width: 699px) {
+  .jobs .company { position: relative; }
+  .jobs article { min-width: 0; }
+  .jobs .company { gap: 12px; }
+  .jobs .company > div { flex: 1; overflow-wrap: anywhere; }
+  .job-toggle { display: block; flex: none; width: 32px; height: 32px; padding: 0; border: 0; border-radius: 50%; background: var(--navy); color: #fff; font: inherit; font-size: 22px; line-height: 31px; cursor: pointer; }
+  .job-toggle::before { content: "+"; }
+  .job-toggle::after { content: ""; position: absolute; inset: 0; }
+  .jobs .open .job-toggle::before { content: "−"; }
+  .jobs .collapsible:not(.open) > p, .jobs .collapsible:not(.open) > .more { display: none; }
+  .jobs .collapsible:not(.open) .company { margin-bottom: 0; }
+  .jobs .collapsible > .cover::after { content: none; }
+}
+@media (max-width: 359px) {
+  .jobs h3 { font-size: 17px; }
+  .jobs article .logo { width: 44px; }
 }

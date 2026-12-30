@@ -166,3 +166,16 @@ if (track) {
   addEventListener("resize", update);
   update();
 }
+
+// En celular, las experiencias anteriores se despliegan con «+»
+const english = document.documentElement.lang.startsWith("en");
+document.querySelectorAll(".jobs article").forEach((job) => {
+  const toggle = document.createElement("button");
+  toggle.type = "button";
+  toggle.className = "job-toggle";
+  toggle.setAttribute("aria-expanded", "false");
+  toggle.setAttribute("aria-label", `${english ? "Details of" : "Detalle de"} ${job.querySelector("h3").textContent}`);
+  toggle.addEventListener("click", () => toggle.setAttribute("aria-expanded", job.classList.toggle("open")));
+  job.querySelector(".company").append(toggle);
+  job.classList.add("collapsible");
+});
