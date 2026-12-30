@@ -258,7 +258,8 @@ footer .social { margin-bottom: 12px; }
 }
 
 @media (min-width: 700px) {
-  .slide { flex-basis: 47%; padding: 20px; }
+  .slide { flex-basis: calc((100% - 18px) / 2); padding: 20px; }
+  .slide:nth-child(even) { scroll-snap-align: none; }
 }
 
 @media (min-width: 1000px) {
