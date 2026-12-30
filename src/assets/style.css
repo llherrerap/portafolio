@@ -179,9 +179,9 @@ h3 { font-size: 23px; line-height: 1.2; }
 .cover::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
 .cover:focus-visible { outline: none; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.logo { display: flex; align-items: center; justify-content: center; height: 68px; margin-bottom: 16px; padding: 10px 16px; border-radius: 16px; background: #fff; }
-.logo img { width: auto; height: auto; max-width: 190px; max-height: 48px; }
-.logo.rita { padding-block: 4px; background: #202e6c; }
+.logo { display: flex; align-items: center; height: 56px; margin-bottom: 16px; }
+.logo img { width: auto; height: auto; max-width: 200px; max-height: 52px; }
+.logo.cobis img { width: 190px; }
 .jobs h3 { margin-block: 6px; }
 .jobs .role { margin-bottom: 8px; color: var(--navy); }
 
