@@ -75,7 +75,7 @@ h3 { font-size: 23px; line-height: 1.2; }
 .links a::before, .lang a::before { content: "{"; content: "{" / ""; transform: translateX(-0.35em); }
 .links a::after, .lang a::after { content: "}"; content: "}" / ""; margin-inline: 0 -0.6em; transform: translateX(0.35em); }
 .menu a:is(:hover, :focus-visible, [aria-current="true"])::before, .menu a:is(:hover, :focus-visible, [aria-current="true"])::after { opacity: 1; transform: none; }
-.lang [aria-current], .menu .social { display: none; }
+.lang [aria-current], .menu .social, .menu .email { display: none; }
 
 @media (max-width: 999px) {
   .menu { flex-wrap: wrap; margin-inline: -14px; }
@@ -112,6 +112,9 @@ h3 { font-size: 23px; line-height: 1.2; }
   .js .lang a { display: block; padding: 10px 22px; border-radius: 24px; }
   .js .lang [aria-current] { background: var(--mint); color: var(--navy); }
   .js .menu .social { display: flex; color: var(--mint); font-weight: 500; }
+  .js .menu .email { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 12px; margin-top: -10px; }
+  .email span { user-select: all; overflow-wrap: anywhere; }
+  .email button { padding: 6px 14px; border: 2px solid var(--mint); border-radius: 20px; background: none; color: inherit; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
 }
 
 /* Portada */

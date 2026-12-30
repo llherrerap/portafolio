@@ -44,6 +44,21 @@ addEventListener("keydown", (e) => {
 });
 matchMedia("(min-width: 1000px)").addEventListener("change", () => toggleMenu(false));
 
+// Copiar el correo; si el navegador no deja, queda seleccionado para copiarlo a mano
+const copy = document.querySelector(".email button");
+const address = copy.previousElementSibling;
+const copyLabel = copy.textContent;
+
+copy.addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(address.textContent);
+    copy.textContent = copy.dataset.done;
+    setTimeout(() => { copy.textContent = copyLabel; }, 2000);
+  } catch {
+    getSelection().selectAllChildren(address);
+  }
+});
+
 // La consola escribe el programa y al final muestra el resultado
 const scene = document.querySelector(".scene");
 const code = scene.querySelector(".code");
