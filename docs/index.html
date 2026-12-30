@@ -18,9 +18,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/img/favicon.svg?v=3" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/style.css?v=831eb0ed">
+  <link rel="stylesheet" href="assets/style.css?v=480e84ec">
   <script>document.documentElement.classList.add("js")</script>
-  <script src="assets/main.js?v=831eb0ed" defer></script>
+  <script src="assets/main.js?v=480e84ec" defer></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -215,37 +215,57 @@ Hola, soy Liliana</pre>
     <section id="proyectos" class="band">
       <div class="wrap">
         <h2>Proyectos</h2>
-        <article class="card wide">
-          <img src="assets/img/museo-1340.webp" srcset="assets/img/museo-700.webp 700w, assets/img/museo-1340.webp 1340w" sizes="(min-width: 860px) 60vw, 92vw" width="1340" height="636" alt="Portada del museo virtual sobre un paisaje de montañas cultivadas" loading="lazy">
-          <div>
+        <div class="showcase">
+          <div class="tabs" role="tablist" aria-label="Proyectos principales"><button type="button" role="tab" id="tab-mp" aria-controls="panel-mp">Mercado Pago</button><button type="button" role="tab" id="tab-rita" aria-controls="panel-rita">RITA</button><button type="button" role="tab" id="tab-iris" aria-controls="panel-iris">IRIS</button><button type="button" role="tab" id="tab-talentos" aria-controls="panel-talentos">Talentos</button><button type="button" role="tab" id="tab-finanzapp" aria-controls="panel-finanzapp">FinanzApp</button></div>
+          <div class="panels">
+          <article class="panel" role="tabpanel" id="panel-mp" aria-labelledby="tab-mp">
+            <div class="window"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="shot"><img src="assets/img/inversiones.svg" width="640" height="300" alt="Ilustración de una aplicación de inversiones"></div></div>
+            <h3>Mercado Pago Inversiones</h3>
+            <p>Servicios backend en Go para el área de inversiones.</p>
+            <p class="tech">Go · AWS · Datadog</p>
+            
+          </article>
+          <article class="panel" role="tabpanel" id="panel-rita" aria-labelledby="tab-rita">
+            <div class="window"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="shot"><div class="brandmark">RITA<small>Red de Investigaciones de Tecnología Avanzada</small></div></div></div>
+            <h3>Sitio web RITA</h3>
+            <p>Actualización del sitio de la red de investigación, con mejoras de seguridad y conexión a su intranet.</p>
+            <p class="tech">Drupal · JavaScript · PostgreSQL</p>
+            <a class="more" href="https://rita.udistrital.edu.co/" target="_blank" rel="noopener">Ir al sitio<span class="sr"> de RITA (se abre en otra pestaña)</span></a>
+          </article>
+          <article class="panel" role="tabpanel" id="panel-iris" aria-labelledby="tab-iris">
+            <div class="window"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="shot"><img src="assets/img/iris.webp" width="1144" height="612" alt="Página de inicio de IRIS"></div></div>
+            <h3>IRIS</h3>
+            <p>Sistema Integrado de Solicitudes y Trámites de la Universidad Distrital Francisco José de Caldas.</p>
+            <p class="tech">PHP · MySQL · JavaScript</p>
+            <a class="more" href="https://iris.portaloas.udistrital.edu.co/" target="_blank" rel="noopener">Ir al sitio<span class="sr"> de IRIS (se abre en otra pestaña)</span></a>
+          </article>
+          <article class="panel" role="tabpanel" id="panel-talentos" aria-labelledby="tab-talentos">
+            <div class="window"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="shot"><img src="assets/img/talentos.webp" width="960" height="360" alt="Página de inicio de la Escuela de Arte Talentos"></div></div>
+            <h3>Escuela de Arte Talentos</h3>
+            <p>Sitio web institucional que la Escuela administra por sí misma.</p>
+            <p class="tech">Drupal</p>
+            <a class="more" href="https://www.artetalentos.com/" target="_blank" rel="noopener">Ir al sitio<span class="sr"> de Escuela de Arte Talentos (se abre en otra pestaña)</span></a>
+          </article>
+          <article class="panel" role="tabpanel" id="panel-finanzapp" aria-labelledby="tab-finanzapp">
+            <div class="window"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="shot"><img src="assets/img/finanzapp-1340.webp" width="1340" height="612" alt="Portada de FinanzApp en negro y verde"></div></div>
+            <h3>FinanzApp</h3>
+            <p>Proyecto de grado: analiza ingresos y egresos para ayudar a cumplir metas de ahorro.</p>
+            <p class="tech">Node.js · React · Power BI</p>
+            <a class="more" href="https://github.com/llherrerap/Proyecto-finanzapp" target="_blank" rel="noopener">Ver código<span class="sr"> de FinanzApp (se abre en otra pestaña)</span></a>
+          </article>
+          </div>
+        </div>
+        <h3 class="others">Otros proyectos</h3>
+        <ul class="rows">
+          <li>
             <h3><a href="https://rita.udistrital.edu.co/pedagogiadelamemoria/">Museo Pedagogía de la Memoria</a></h3>
             <p>Museo virtual que relata las experiencias de estudiantes y docentes rurales de Colombia durante el conflicto armado. Hecho para la convocatoria 872 de 2020 del Ministerio de Ciencia.</p>
             <p class="tech">PHP, WordPress, JavaScript, MySQL</p>
-          </div>
-        </article>
-        <div class="pair">
-          <article class="card">
-            <img src="assets/img/finanzapp-1340.webp" srcset="assets/img/finanzapp-700.webp 700w, assets/img/finanzapp-1340.webp 1340w" sizes="(min-width: 860px) 46vw, 92vw" width="1340" height="612" alt="Portada de FinanzApp en negro y verde" loading="lazy">
-            <div>
-              <h3><a href="https://github.com/llherrerap/Proyecto-finanzapp">FinanzApp</a></h3>
-              <p>Prototipo que analiza los ingresos y egresos de una persona para ayudarla a cumplir sus metas de ahorro.</p>
-              <p class="tech">Node.js, React, Power BI</p>
-            </div>
-          </article>
-          <article class="card">
-            <img src="assets/img/busca-flores-1340.webp" srcset="assets/img/busca-flores-700.webp 700w, assets/img/busca-flores-1340.webp 1340w" sizes="(min-width: 860px) 46vw, 92vw" width="1340" height="628" alt="Tablero del juego Busca flores con flores y números" loading="lazy">
-            <div>
-              <h3><a href="https://llherrerap.github.io/buscaflores/">Busca flores</a></h3>
-              <p>Juego web con las reglas del buscaminas.</p>
-              <p class="tech">JavaScript, HTML, CSS</p>
-            </div>
-          </article>
-        </div>
-        <ul class="rows">
+          </li>
           <li>
-            <h3><a href="https://rita.udistrital.edu.co/">Sitio web RITA</a></h3>
-            <p>Actualización del sitio de la red de investigación, con mejoras de seguridad y conexión a su intranet.</p>
-            <p class="tech">Drupal, JavaScript, PostgreSQL</p>
+            <h3><a href="https://llherrerap.github.io/buscaflores/">Busca flores</a></h3>
+            <p>Juego web con las reglas del buscaminas.</p>
+            <p class="tech">JavaScript, HTML, CSS</p>
           </li>
           <li>
             <h3><a href="https://rita.udistrital.edu.co/plantilla/SobreNosotros#productos">Scraping GrupLAC</a></h3>
@@ -265,11 +285,6 @@ Hola, soy Liliana</pre>
           <li>
             <h3><a href="https://rita.udistrital.edu.co/soporte2/upload/">Solicitudes RITA</a></h3>
             <p>Sistema de solicitudes de la red, construido sobre osTicket.</p>
-            <p class="tech">PHP, MySQL, JavaScript</p>
-          </li>
-          <li>
-            <h3><a href="https://iris.portaloas.udistrital.edu.co/">Solicitudes y trámites IRIS</a></h3>
-            <p>Sistema de solicitudes y trámites para la Universidad Distrital, construido sobre osTicket.</p>
             <p class="tech">PHP, MySQL, JavaScript</p>
           </li>
         </ul>
