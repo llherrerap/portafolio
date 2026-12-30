@@ -22,6 +22,8 @@ function build() {
   fs.rmSync(out, { recursive: true, force: true });
   fs.cpSync(path.join(src, "assets"), path.join(out, "assets"), { recursive: true });
   fs.writeFileSync(path.join(out, ".nojekyll"), "");
+  // Archivos que van tal cual en la raíz (verificación de Google: no borrar)
+  fs.cpSync(path.join(src, "root"), out, { recursive: true });
   for (const { file, index, root } of pages) {
     const html = template
       .replace(/\[\[([\s\S]*?)\|([\s\S]*?)\]\]/g, (_, ...texts) => texts[index])
