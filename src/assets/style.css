@@ -267,9 +267,14 @@ h3 { font-size: 23px; line-height: 1.2; }
 .social a { display: block; padding-block: 10px; }
 .foot { padding-block: 28px 24px; background: var(--mint); color: var(--navy); text-align: center; }
 .contacts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.contacts a { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 9px 14px; border: 2px solid #fff; border-radius: 30px; background: #fff; color: var(--navy); font-weight: 700; text-decoration: none; transition: background 0.2s, color 0.2s; }
+.contacts a { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 9px 14px; border: 2px solid var(--brand); border-radius: 30px; background: var(--brand); color: #fff; font-weight: 700; text-decoration: none; transition: background 0.2s, color 0.2s; }
 .contacts li:last-child:nth-child(odd) { grid-column: 1 / -1; }
-.contacts a:hover { border-color: var(--navy); background: var(--navy); color: #fff; }
+.contacts li:nth-child(1) { --brand: #c5221f; }
+.contacts li:nth-child(2) { --brand: #0a5a9e; }
+.contacts li:nth-child(3) { --brand: #0a66c2; }
+.contacts li:nth-child(4) { --brand: #24292f; }
+.contacts li:nth-child(5) { --brand: #0f7a3d; }
+.contacts a:hover { background: #fff; color: var(--brand); }
 .contacts svg { flex: none; width: 22px; height: 22px; fill: currentColor; }
 .contacts svg .line { fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
 .foot h2 { margin-bottom: 18px; color: var(--navy); font-size: clamp(26px, 3vw, 34px); line-height: 1.2; }
