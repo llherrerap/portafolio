@@ -156,6 +156,7 @@ h3 { font-size: 23px; line-height: 1.2; }
 /* Experiencia */
 .now { display: grid; gap: 20px; margin-block: clamp(32px, 4.5vw, 56px); padding: clamp(28px, 3.8vw, 48px) clamp(24px, 3.8vw, 48px); border-radius: 28px; background: #fbe74d; color: #08007b; align-items: center; }
 .company { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; }
+.duties { display: grid; gap: 14px; }
 .now h3 { margin-block: 6px; color: #08007b; font-size: clamp(27px, 2.8vw, 34px); }
 .date, .role, .tech { font-size: 17px; font-weight: 500; line-height: 1.35; }
 .jobs { display: grid; gap: 36px 64px; }
