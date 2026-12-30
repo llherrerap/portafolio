@@ -223,7 +223,11 @@ h3 { font-size: 23px; line-height: 1.2; }
 .controls button { display: grid; place-content: center; flex: none; width: 46px; height: 46px; padding: 0; border: 0; border-radius: 50%; background: var(--navy); cursor: pointer; }
 .controls button:disabled { opacity: 0.3; cursor: default; }
 .controls svg { width: 22px; height: 22px; fill: none; stroke: #fff; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
-.progress { position: relative; width: min(220px, 40vw); height: 6px; overflow: hidden; border-radius: 6px; background: var(--line); }
+.controls .play { border: 2px solid var(--navy); background: none; }
+.controls .play svg { stroke: var(--navy); }
+.play .i-play, .play.stopped .i-pause { display: none; }
+.play.stopped .i-play { display: block; }
+.progress { position: relative; width: min(220px, 30vw); height: 6px; overflow: hidden; border-radius: 6px; background: var(--line); }
 .progress i { position: absolute; inset-block: 0; left: 0; width: 30%; border-radius: 6px; background: var(--navy); }
 .others { margin-top: clamp(40px, 5vw, 64px); font-size: clamp(24px, 2.6vw, 30px); }
 .acc { margin-top: 20px; }
