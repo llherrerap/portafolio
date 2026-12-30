@@ -213,10 +213,9 @@ h3 { font-size: 23px; line-height: 1.2; }
 .dots i:nth-child(3) { background: #8fd9c8; }
 .shot { aspect-ratio: 1.75; }
 .shot img[src$="talentos.webp"] { object-fit: contain; object-position: top; background: #015081; }
+.shot img[src$="rita.webp"] { object-position: center top; }
 .shot img[src$="iris.webp"] { object-fit: contain; object-position: top; }
-.shot img, .brandmark { width: 100%; height: 100%; object-fit: cover; object-position: left top; }
-.brandmark { display: grid; place-content: center; gap: 6px; padding: 16px; background: #c9f2ea; color: var(--navy); font-size: 56px; font-weight: 800; line-height: 1; text-align: center; }
-.brandmark small { font-size: 15px; font-weight: 500; line-height: 1.3; }
+.shot img { width: 100%; height: 100%; object-fit: cover; object-position: left top; }
 .panel h3 { margin-block: 18px 8px; color: #fff; font-size: clamp(23px, 2.8vw, 32px); line-height: 1.15; }
 .panel .tech { margin-block: 10px 0; color: #c9f2ea; }
 .panel .more { display: inline-block; margin-top: 16px; text-decoration: none; }
