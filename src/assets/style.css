@@ -257,8 +257,9 @@ h3 { font-size: 23px; line-height: 1.2; }
 
 /* Formación y contacto */
 .study ul { display: grid; gap: 16px; margin-top: clamp(24px, 3vw, 40px); }
-.study li { padding: clamp(24px, 3vw, 36px); border-radius: 24px; background: #fff; }
-.study .mark { display: block; width: auto; height: 76px; margin-bottom: 18px; }
+.study li { display: flex; align-items: center; gap: clamp(14px, 2vw, 24px); padding: clamp(18px, 2.6vw, 32px); border-radius: 24px; background: #fff; }
+.study .mark { flex: none; width: clamp(56px, 6.5vw, 80px); height: 96px; object-fit: contain; }
+.study li > div { min-width: 0; }
 .study .date { margin-bottom: 8px; font-size: 15px; font-weight: 700; }
 .study h3 { margin-bottom: 6px; font-size: clamp(21px, 2.3vw, 28px); line-height: 1.15; }
 .study p { font-size: clamp(17px, 1.4vw, 19px); }
